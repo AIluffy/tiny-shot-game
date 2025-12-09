@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Nano Shooter</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body{margin:0;overflow:hidden;background:#000;touch-action:none}
+    canvas{image-rendering:pixelated}
+  </style>
+</head>
+<body class="flex items-center justify-center h-screen bg-black">
+  <canvas id="c" width="600" height="800" class="max-h-full max-w-full aspect-[3/4] cursor-crosshair bg-gray-900"></canvas>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
